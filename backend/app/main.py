@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.routes import price
+"aaaaaa"
 
 app = FastAPI(title="Crypto Tracker API")
 
