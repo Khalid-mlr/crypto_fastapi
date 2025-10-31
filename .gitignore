@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.idea/
+# Node frontend
+node_modules/
+dist/
+build/
+# macOS
+.DS_Store
